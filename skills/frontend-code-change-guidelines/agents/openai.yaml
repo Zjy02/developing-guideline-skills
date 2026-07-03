@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Code Change Guidelines"
+  short_description: "前端代码改动流程、格式化与组织规范指南"
+  default_prompt: "Use $frontend-code-change-guidelines to make frontend code changes with review, formatting, comments, and file-organization discipline."
